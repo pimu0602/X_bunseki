@@ -1,0 +1,28 @@
+[
+  {
+    "date": "2026-07-19",
+    "period": "過去7日（7/13〜7/19）",
+    "followers": 115,
+    "verified_followers": 39,
+    "impressions": 29000,
+    "impressions_change_pct": 21,
+    "engagement_rate_shown_pct": 1.0,
+    "engagement_rate_change_pct": -4.8,
+    "engagements": 301,
+    "engagements_change_pct": 15,
+    "profile_visits": 44,
+    "profile_visits_change_pct": -10,
+    "replies": 12,
+    "replies_change_pct": -14,
+    "likes": 191,
+    "likes_change_pct": 33,
+    "reposts": 33,
+    "reposts_change_pct": -2.9,
+    "bookmarks": 21,
+    "bookmarks_change_pct": 10,
+    "shares": 0,
+    "shares_change_pct": -100,
+    "weighted_score": 1028.5,
+    "notes": "いいね偏重（+33%）でリプ減（-14%）。加重スコアの最大要因はプロフアクセス44件。"
+  }
+]
